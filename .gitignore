@@ -1,0 +1,20 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Env & local databases
+.env
+backend/.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# macOS
+.DS_Store
